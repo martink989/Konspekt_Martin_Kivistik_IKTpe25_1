@@ -1,0 +1,1 @@
+# Konspekt_Martin_Kivistik_IKTpe25_1
